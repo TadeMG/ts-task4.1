@@ -1,0 +1,23 @@
+.weatherButton {
+  width: 160px;
+  height: 160px;
+  border: 1px solid white;
+  border-radius: 20px;
+  background-size: cover;
+  background-position: center;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.summer {
+  background-image: url("/src/files/assets/summer-bg.jpg");
+}
+.rain {
+  background-image: url("/src/files/assets/rainy-bg.jpg");
+}
+
+.winter {
+  background-image: url("/src/files/assets/winter-bg.jpg");
+}

@@ -1,0 +1,20 @@
+@font-face {
+  font-family: "Roboto";
+  src: url("/src/files/fonts/Roboto-Black.ttf") format("truetype"),
+    url("/src/files/fonts/Roboto-BlackItalic.ttf") format("truetype"),
+    url("/src/files/fonts/Roboto-Bold.ttf") format("truetype"),
+    url("/src/files/fonts/Roboto-BoldItalic.ttf") format("truetype"),
+    url("/src/files/fonts/Roboto-Italic.ttf") format("truetype"),
+    url("/src/files/fonts/Roboto-Italic.ttf") format("truetype"),
+    url("/src/files/fonts/Roboto-LightItalic.ttf") format("truetype"),
+    url("/src/files/fonts/Roboto-Medium.ttf") format("truetype"),
+    url("/src/files/fonts/Roboto-MediumItalic.ttf") format("truetype"),
+    url("/src/files/fonts/Roboto-Regular.ttf") format("truetype"),
+    url("/src/files/fonts/Roboto-Thin.ttf") format("truetype"),
+    url("/src/files/fonts/Roboto-ThinItalic.ttf") format("truetype");
+}
+
+body {
+  margin: 0;
+  font-family: "Roboto";
+}

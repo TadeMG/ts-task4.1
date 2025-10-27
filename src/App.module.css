@@ -1,0 +1,36 @@
+.appContainer {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  height: 100vh;
+  transition: 1s;
+  gap: 15px;
+  background-size: cover;
+}
+
+.summer {
+  background-image: url("/src/files/assets/summer-bg.jpg");
+}
+.rain {
+  background-image: url("/src/files/assets/rainy-bg.jpg");
+}
+
+.winter {
+  background-image: url("/src/files/assets/winter-bg.jpg");
+}
+
+.title {
+  font-size: 50px;
+  margin: 0;
+  color: coral;
+}
+
+.weatherContainer {
+  display: flex;
+  gap: 25px;
+}
+
+.weatherIcon {
+  width: 50px;
+  height: 50px;
+}
